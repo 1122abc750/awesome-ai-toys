@@ -47,6 +47,7 @@
 | **即梦 AI** | 图文快速生成短视频，支持编辑与二创 | [jimeng.jianying.com](https://jimeng.jianying.com/ai-tool/home) |
 | **LipSync.Video** | 静态照片配音生成“开口说话”视频 | [lipsync.video](https://lipsync.video) |
 | **Pika** | 擅长生成动漫风格短视频，适合创意表达 | [pika.art](https://www.pika.art) |
+| **LobbyClip** | 将两张朋友、情侣或宠物照片合成酒店大厅双人短视频；布局预览免费，MP4 生成付费 | [lobbyclip.com](https://www.lobbyclip.com/) |
 
 
 ## 🎵 AI 音频 / Audio
